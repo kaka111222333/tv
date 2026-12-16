@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-15",
-  "title": "Birdwatchers assemble!",
-  "copyright": "Common redpoll perched in alder during a snowstorm in New York (© Marie Read/Minden Pictures)",
+  "date": "2026-12-16",
+  "title": "Aglow in the Black Forest",
+  "copyright": "Christmas market in the Ravenna Gorge, Black Forest, Germany (© Arnulf Hettrich/Getty Images)",
   "image_url": "bing/bing.jpg",
   "original_url": "https://www.bing.com$(echo "$JSON_RESPONSE" | jq -r .images[0].url)",
   "resolution": "1920x1080",
