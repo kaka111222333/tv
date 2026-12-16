@@ -1,7 +1,7 @@
 {
   "date": "2026-12-16",
-  "title": "Aglow in the Black Forest",
-  "copyright": "Christmas market in the Ravenna Gorge, Black Forest, Germany (© Arnulf Hettrich/Getty Images)",
+  "title": "Snow and alpenglow",
+  "copyright": "Spruce forest and mountains at sunrise, Pokljuka, Slovenia (© 24K-Production/Alamy)",
   "image_url": "bing/bing.jpg",
   "original_url": "https://www.bing.com$(echo "$JSON_RESPONSE" | jq -r .images[0].url)",
   "resolution": "1920x1080",
