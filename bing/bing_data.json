@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-17",
-  "title": "Taking the scenic route",
-  "copyright": "First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)",
+  "date": "2026-12-18",
+  "title": "The glow of inspiration",
+  "copyright": "Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images)",
   "image_url": "bing/bing.jpg",
   "original_url": "https://www.bing.com$(echo "$JSON_RESPONSE" | jq -r .images[0].url)",
   "resolution": "1920x1080",
