@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-18",
-  "title": "The glow of inspiration",
-  "copyright": "Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images)",
+  "date": "2026-12-19",
+  "title": "A black and white winter",
+  "copyright": "Two giant pandas climbing a tree, Sichuan, China (© Juan Carlos Munoz/Minden)",
   "image_url": "bing/bing.jpg",
   "original_url": "https://www.bing.com$(echo "$JSON_RESPONSE" | jq -r .images[0].url)",
   "resolution": "1920x1080",
