@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-19",
-  "title": "A black and white winter",
-  "copyright": "Two giant pandas climbing a tree, Sichuan, China (© Juan Carlos Munoz/Minden)",
+  "date": "2026-12-20",
+  "title": "Warming up the polar night",
+  "copyright": "Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock)",
   "image_url": "bing/bing.jpg",
   "original_url": "https://www.bing.com$(echo "$JSON_RESPONSE" | jq -r .images[0].url)",
   "resolution": "1920x1080",
