@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-27",
-  "title": "Where icebergs are born",
-  "copyright": "Aurora borealis over Ilulissat, Greenland (© nevereverro/Getty Images)",
+  "date": "2026-12-28",
+  "title": "Carved in sandstone",
+  "copyright": "Sas Bahu Temple, Gwalior Fort, Madhya Pradesh, India (© ImagesofIndia/Shutterstock)",
   "image_url": "bing/bing.jpg",
   "original_url": "https://www.bing.com$(echo "$JSON_RESPONSE" | jq -r .images[0].url)",
   "resolution": "1920x1080",
