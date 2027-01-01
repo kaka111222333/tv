@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-31",
-  "title": "Goodbye 2026!",
-  "copyright": "Big Ben at midnight on New Year's Eve, London, England (© oversnap/Getty Images)",
+  "date": "2027-01-01",
+  "title": "New Year naps",
+  "copyright": "Lions resting in a tree, Serengeti National Park, Tanzania (© Photoservice/Getty Images Plus)",
   "image_url": "bing/bing.jpg",
   "original_url": "https://www.bing.com$(echo "$JSON_RESPONSE" | jq -r .images[0].url)",
   "resolution": "1920x1080",
